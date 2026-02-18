@@ -1,0 +1,93 @@
+html{
+    scroll-behavior: smooth;
+}
+.txx {
+    text-align: center;
+    color: white;
+    font-size: 25px;
+}
+.headd {
+    margin: auto;
+    background-color: black;
+
+}
+.navstr{
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+}
+body{
+    background-color: azure;
+}
+.photo{
+    width: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+    
+}
+.txt-contr{
+    max-width: 400px;
+    justify-content: center;
+    text-align: center;
+    height: 100px;
+    flex: 1;
+}
+.txt-contr:hover{
+    opacity: 70%;
+    color: red;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+button{
+    border-radius: 10px;
+    display: flex;
+    margin: auto;
+    
+    background-color: gainsboro;
+}
+.legend {
+    width: 100%;
+    max-width: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+}
+.pss {
+    text-align: center;
+    font-size: 20px;
+    flex: 1;
+  
+   
+}
+.pss:hover{
+    opacity: 70%;
+    color: blue;
+}
+.hedd{
+    
+
+}
+.imgg{
+    display: flex;
+    justify-content: center;
+}
+.centre {
+    display: flex;
+    justify-content: flex-start;
+}
+img:hover{
+    opacity: 90%;
+    color: rgba(208, 198, 198, 0.379);
+}
+.navv{
+    background-color: white;
+    margin: auto;
+    transform: rotate(-90deg);
+}
+h2 {
+    font-size: 20px;
+}
